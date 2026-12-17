@@ -1,0 +1,20 @@
+{
+  "name": "nepali_datetime",
+  "package": "nepali-datetime",
+  "version": "1.0.0",
+  "title": "مكتبة nepali_datetime للغة APL",
+  "description": "مكتبة nepali_datetime للغة APL. كلمات عربية للغة APL تلف حزمة nepali_datetime.",
+  "entry": "nepali_datetime_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "nepali-datetime"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "nepali_datetime"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-nepali_datetime"
+}
