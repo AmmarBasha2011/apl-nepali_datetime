@@ -1,3 +1,5 @@
+Last updated: 2026-12-17
+
 # مكتبة nepali_datetime للغة APL
 
 مكتبة nepali_datetime للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `nepali_datetime`.
